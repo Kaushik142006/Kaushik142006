@@ -1,28 +1,34 @@
+
 <div align="center">
 
 # Kaushik Sathyanarayana
 
-**Machine Learning Engineer · AI Enthusiast · Builder of Intelligent Systems**
+**Data Scientist · Machine Learning Engineer · Agentic AI Developer**
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
-[![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
-[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com)
-[![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge&logo=python&logoColor=white)](https://www.nltk.org)
+[![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)](https://www.langchain.com/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-2D6A4F?style=for-the-badge)](https://www.langchain.com/langgraph)
 
-*I turn raw data into intelligent systems — from classical ML to cutting-edge GenAI.*
+*Turning data into insights and building intelligent applications with Machine Learning and Agentic AI.*
 
+*Building intelligent systems with Machine Learning, Generative AI, and Agentic AI — transforming complex problems into practical applications.*
 </div>
 
 ---
 
 ## 🧠 About Me
 
-Machine Learning Engineer with hands-on experience across the full ML lifecycle — from data preprocessing and feature engineering to model development, evaluation, and deployment. I specialize in building real-world AI solutions using **NLP**, **Generative AI**, and **LLM-powered applications**.
+I am an **Artificial Intelligence and Robotics Engineering student** focused on Data Science, Machine Learning, and AI Engineering.
 
-Currently pursuing a **B.E. in Artificial Intelligence & Robotics** , I bring a strong foundation in both theory and applied engineering.
+I enjoy working with data throughout its lifecycle — from data collection, cleaning, exploration, and visualization to feature engineering, predictive modeling, and evaluation.
 
-> 💡 *What I bring to the table:* The ability to go from a messy dataset to a production-ready ML solution — fast, clean, and effective.
+Beyond traditional Data Science, I explore **Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), and Agentic AI systems** to build intelligent applications capable of reasoning, automation, and tool interaction.
+
+Currently pursuing a **B.E. in Artificial Intelligence & Robotics at Dayananda Sagar College of Engineering, Bengaluru (2024–2028)**.
+
+> 💡 *My focus is on combining data-driven insights, machine learning, and intelligent AI systems to solve practical real-world problems.*
 
 ---
 
@@ -30,57 +36,105 @@ Currently pursuing a **B.E. in Artificial Intelligence & Robotics** , I bring a 
 
 | Domain | Technologies |
 |---|---|
-| **Languages** | `Python` · `C` · `SQL` |
-| **ML / DL** | `Scikit-learn` · `PyTorch` · `NLTK` · `Gensim` |
-| **Data & Viz** | `NumPy` · `Pandas` · `Matplotlib` · `Seaborn` |
-| **Frameworks** | `Streamlit` · `Gradio` |
-| **GenAI / LLMs** | `OpenAI API` · `Prompt Engineering` · `LLM Applications` · `Ollama` |
-| **Databases** | `MySQL` · `SQLite` |
-| **Tools** | `Git` · `GitHub` · `VS Code` · `Jupyter Notebook` |
+| **Programming Languages** | `Python` · `C` · `C++` · `SQL` |
+| **Data Science & Analytics** | `Pandas` · `NumPy` · `Excel` · `EDA` · `Data Cleaning` · `Data Visualization` · `Feature Engineering` |
+| **Data Visualization** | `Matplotlib` · `Seaborn` |
+| **Machine Learning** | `Scikit-learn` · `Random Forest` · `Isolation Forest` · `Anomaly Detection` · `Predictive Modeling` · `Model Evaluation` |
+| **Deep Learning** | `PyTorch` · `Neural Networks` · `Model Training` · `Model Evaluation` |
+| **Generative AI** | `LLMs` · `RAG` · `Agentic RAG` · `Prompt Engineering` · `Local LLMs` |
+| **Agentic AI** | `LangChain` · `LangGraph` · `MCP` · `Multi-Agent Systems` · `Tool Calling` |
+| **AI Tools** | `Ollama` · `Hugging Face` |
+| **Backend & Frameworks** | `FastAPI` · `Streamlit` · `Gradio` |
+| **Databases** | `PostgreSQL` · `MySQL` · `SQLite` |
+| **Developer Tools** | `Git` · `GitHub` · `VS Code` · `Jupyter Notebook` |
 
+---
+
+## 💼 Internship Experience
+
+### 1M1B – AI for Sustainability Virtual Internship
+
+**1M1B | IBM SkillsBuild | AICTE**
+
+*July 2026 – September 2026*
+
+- Participated in a virtual internship focused on applying Artificial Intelligence to sustainability challenges.
+- Explored AI-driven approaches to address real-world sustainability problems.
+- Gained exposure to practical AI applications and technology-driven problem-solving.
+
+###      [View Certificate](https://drive.google.com/file/d/1bL5sJqryzgOya7QfiE6L9ERCrpx486Ti/view)
 ---
 
 ## 🚀 Featured Projects
 
-### 🔒 [Cargo Guard AI Risk System](https://github.com/Kaushik142006)
-> Anomaly detection + risk prediction engine for cargo logistics  
-- Built an end-to-end pipeline that identifies anomalous shipments and predicts risk levels using ML models
+### 🤖 [MechAI – AI-Powered CAD Automation](https://github.com/Kaushik142006/MECH-AI-V5)
 
-### 🤖 [Mech AI](https://github.com/Kaushik142006)
-> AI-driven automation system designed to streamline workflows and reduce manual decision overhead
-- Task automation with measurable efficiency gains
-- Modular components (data → logic → outputs) for maintainability
-- Real-world usability: predictable behavior, clean interfaces
-- **Stack:** Python · Automation · AI Systems
+> A local-first AI-powered engineering application combining Large Language Models with CAD automation and 3D modeling.
 
-### 📄 [RFP Insight Engine](https://github.com/Kaushik142006)
-> NLP-driven document analysis tool  
-- Engineered an intelligent system that extracts key insights from RFP documents using natural language processing
+- Developed AI-assisted workflows for 3D modeling and engineering applications.
+- Integrated local Large Language Models through Ollama.
+- Implemented CAD modeling workflows using build123d.
+- Developed modular application components for 3D modeling, image-to-model workflows, and simulation.
+- Focused on local execution without depending on paid cloud AI APIs.
 
-### 📰 [News Detector AI](https://github.com/Kaushik142006)
-> Fake news classification system  
-- Created a text classification pipeline that distinguishes real news from misinformation with high accuracy
+**Stack:** Python · Ollama · build123d · Gradio · AI Automation
+
+### 🔒 [FinGuard – Agentic Financial Risk & Investigation System](https://github.com/Kaushik142006/FinGuard)
+
+> An intelligent financial crime risk assessment and investigation platform for identifying suspicious transactions, analyzing financial networks, and supporting investigations.
+
+- Developed a unified risk assessment engine combining Random Forest, Isolation Forest, and rule-based detection.
+- Implemented transaction monitoring and user-history-based anomaly detection.
+- Built financial network investigation capabilities to identify suspicious relationships, transaction patterns, and potential mule accounts.
+- Integrated AI-assisted investigation workflows for analyzing and explaining suspicious financial activities.
+- Developed an interactive platform for financial risk analysis and investigation.
+
+**Stack:** Python · Scikit-learn · Pandas · LangGraph · Ollama · React · TypeScript
+
+### 📦 [Cargo Guard – AI Risk Prediction System](https://github.com/Kaushik142006/Cargo-ai)
+
+> A machine learning-based cargo logistics risk analysis system for detecting anomalous shipments and predicting potential operational risks.
+
+- Developed machine learning pipelines for cargo shipment risk prediction.
+- Applied anomaly detection techniques to identify unusual shipment patterns.
+- Implemented data preprocessing and feature engineering workflows.
+- Applied predictive analytics to cargo logistics risk assessment.
+
+**Stack:** Python · Scikit-learn · Pandas · NumPy · Machine Learning
+
+### 🌐 [VaniSetu – Multilingual NLP Application](https://github.com/Kaushik142006/VaniSetu)
+
+> A multilingual language application designed to make translation between Indian languages more accessible.
+
+- Developed a multilingual translation application supporting Hindi, Kannada, Telugu, and Malayalam.
+- Built a FastAPI backend and Vite-based frontend.
+- Integrated the application into an Android app using Capacitor.
+- Focused on accessible multilingual communication through a mobile-friendly application.
+
+**Stack:** Python · FastAPI · NLP · Vite · Capacitor · Android
 
 ---
 
-## 💼 What I Do
+## 💡 What I Do
 
-```
-✦  Design & build ML pipelines from scratch — data in, predictions out
-✦  Develop GenAI applications using OpenAI APIs and prompt engineering
-✦  Apply NLP techniques for text analysis, classification, and insight extraction
-✦  Transform raw, unstructured data into actionable intelligence
-✦  Prototype and deploy ML apps with Streamlit for rapid iteration
+```text
+✦ Extract meaningful insights from raw data through data cleaning and exploratory analysis.
+✦ Build machine learning models for prediction, classification, and anomaly detection.
+✦ Develop end-to-end data science pipelines, from preprocessing to model evaluation.
+✦ Create AI agents and multi-agent workflows using LangGraph and LangChain.
+✦ Build RAG and Agentic RAG applications using LLMs and external tools.
+✦ Experiment with local LLMs using Ollama and open-source AI technologies.
+✦ Develop intelligent applications using Python, FastAPI, React, and Gradio.
 ```
 
 ---
 
 ## 🏆 Achievements
 
-- 🔬 Built **multiple real-world ML solutions** spanning anomaly detection, NLP, and classification
-- 📊 Applied advanced ML techniques for **prediction, risk analysis, and document understanding**
-- 🧹 Converted **raw, unstructured data into meaningful insights** powering business decisions
-- 🎓 Maintaining a **9.6 CGPA** in B.E. Artificial Intelligence & Robotics (2024–2028)
+- 🥉 **3rd Place – CMRIT ForgeX 2026.**
+- 🏅 **Top 20 – VibeHack 2.0**, NEXEn Model Development track, among 25,000+ registrations.
+- 🔬 Developed multiple AI and machine learning applications across engineering automation, financial risk analysis, and multilingual NLP.
+- 🎓 Achieved a **9.225 first-year CGPA** in B.E. Artificial Intelligence & Robotics.
 
 ---
 
@@ -104,6 +158,6 @@ Currently pursuing a **B.E. in Artificial Intelligence & Robotics** , I bring a 
 
 ---
 
-⭐ *If you find my work interesting, consider giving a star to my repos!*
+⭐ *If you find my work interesting, consider giving a star to my repositories!*
 
 </div>
