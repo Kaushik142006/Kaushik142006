@@ -3,7 +3,7 @@
 
 # Kaushik Sathyanarayana
 
-**Data Scientist · Machine Learning Engineer · Agentic AI Developer**
+**Agentic AI Developer · Machine Learning Engineer · Data Scientist**
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
