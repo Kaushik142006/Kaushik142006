@@ -134,8 +134,6 @@ Currently pursuing a **B.E. in Artificial Intelligence & Robotics at Dayananda S
 - 🥉 **3rd Place – CMRIT ForgeX 2026.**
 - 🏅 **Top 20 – VibeHack 2.0**, NEXEn Model Development track, among 25,000+ registrations.
 - 🔬 Developed multiple AI and machine learning applications across engineering automation, financial risk analysis, and multilingual NLP.
-- 🎓 Achieved a **9.225 first-year CGPA** in B.E. Artificial Intelligence & Robotics.
-
 ---
 
 ## 📜 Certifications
